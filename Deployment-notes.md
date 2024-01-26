@@ -15,6 +15,7 @@ If you need to do it from scratch then I'd expect the following steps would be r
 
 1. Seed the database with `./artisan migrate:fresh --seed`.  This should provide a set of basica data for your site with a South Australian spin.
 1. Create an initial user with `./artisan make:filament-user`.  Feel free to repeat this as many times as you'd like, however once a Super Admin is defined you can do all this from the admin area.
+1. Generate the Permissions & Policies for Shield with `./artisan shield:install --fresh`
 1. Setup your Super User account with `./artisan shield:super-admin`
 
 To run these commands you'd typically need CLI access on the machine you're doing it on. On Fly.io you can connect via SSH using `fly ssh console -a <name-of-instance>`.
