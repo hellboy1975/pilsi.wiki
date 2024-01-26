@@ -17,4 +17,6 @@ If you need to do it from scratch then I'd expect the following steps would be r
 1. Create an initial user with `./artisan make:filament-user`.  Feel free to repeat this as many times as you'd like, however once a Super Admin is defined you can do all this from the admin area.
 1. Setup your Super User account with `./artisan shield:super-admin`
 
-These instructions would be the same if you're setting up a local dev environment, though if you're using `sail` like I do replace `./artisan` with `sail artisan`.
+To run these commands you'd typically need CLI access on the machine you're doing it on. On Fly.io you can connect via SSH using `fly ssh console -a <name-of-instance>`.
+
+These instructions would be the same if you're setting up a local dev environment. If you're using `sail` like I do replace `./artisan` with `sail artisan`.
