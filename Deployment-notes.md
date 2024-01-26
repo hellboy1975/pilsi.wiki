@@ -5,7 +5,7 @@ PiLSi will eventually have 2 servers:
 
 At the moment while the site is in testing, only the Staging server is being used.
 
-The site is currently being hosted on [Fly.io](https://fly.io/) using their [fly-laravel](https://github.com/fly-apps/fly-laravel) tool.
+The site is currently being hosted on [Fly.io](https://fly.io/) and configured using their [fly-laravel](https://github.com/fly-apps/fly-laravel) tool.  Use the `fly` commands instead of the `fly-laravel` commands for deploying.
 
 ## Deployments to new servers
 
